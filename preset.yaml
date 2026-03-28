@@ -1,0 +1,10 @@
+name: codi-e2e-test-preset
+description: E2E test preset for GitHub import verification
+version: 1.0.0
+artifacts:
+  rules:
+    - e2e-test-rule
+  skills:
+    - greeting
+  agents:
+    - e2e-bot
