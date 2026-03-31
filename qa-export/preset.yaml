@@ -1,0 +1,21 @@
+name: qa-export
+description: ""
+version: 1.0.0
+artifacts:
+  rules:
+    - codi-code-style
+    - codi-error-handling
+    - codi-git-workflow
+    - codi-improvement-dev
+    - codi-testing
+  skills:
+    - codi-commit
+    - codi-code-review
+    - codi-security-scan
+    - codi-compare-preset
+  agents:
+    - codi-code-reviewer
+  commands:
+    - codi-commit
+    - codi-review
+    - codi-security-scan
