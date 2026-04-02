@@ -1,0 +1,50 @@
+name: contrib-1775169435653
+description: Community contribution
+version: 1.0.0
+artifacts:
+  rules:
+    - codi-agent-usage
+    - codi-api-design
+    - codi-architecture
+    - codi-code-style
+    - codi-documentation
+    - codi-error-handling
+    - codi-git-workflow
+    - codi-improvement-dev
+    - codi-performance
+    - codi-production-mindset
+    - codi-security
+    - codi-simplicity-first
+    - codi-testing
+    - codi-typescript
+    - codi-workflow
+  skills:
+    - codi-agent-creator
+    - codi-code-review
+    - codi-codebase-onboarding
+    - codi-command-creator
+    - codi-commit
+    - codi-compare-preset
+    - codi-contribute
+    - codi-documentation
+    - codi-e2e-testing
+    - codi-guided-qa-testing
+    - codi-operations
+    - codi-preset-creator
+    - codi-refactoring
+    - codi-rule-creator
+    - codi-security-scan
+    - codi-skill-creator
+    - codi-test-coverage
+  agents:
+    - codi-code-reviewer
+    - codi-security-analyzer
+    - codi-test-generator
+  commands:
+    - codi-commit
+    - codi-onboard
+    - codi-refactor
+    - codi-review
+    - codi-security-scan
+    - codi-test-coverage
+    - codi-test-run
